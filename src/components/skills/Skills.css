@@ -1,0 +1,141 @@
+.skills {
+  background: var(--bg-primary);
+  padding: 80px 20px;
+}
+
+.skills-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.skills-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 60px;
+  letter-spacing: -0.8px;
+  text-align: center;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+}
+
+/* Category Card */
+.skill-category-block {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 24px;
+  transition: all 0.3s ease;
+}
+
+.skill-category-block:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+}
+
+.category-header {
+  margin-bottom: 18px;
+}
+
+.category-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.category-divider {
+  width: 50px;
+  height: 3px;
+  border-radius: 3px;
+  background: var(--accent);
+}
+
+/* Skills Chips */
+.skills-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  transition: all 0.25s ease;
+}
+
+.skill-chip:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.chip-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  font-size: 16px;
+}
+
+.chip-text {
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .skills {
+    padding: 60px 16px;
+  }
+
+  .skills-title {
+    font-size: 32px;
+    margin-bottom: 48px;
+  }
+
+  .skills-grid {
+    gap: 28px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .skills {
+    padding: 48px 16px;
+  }
+
+  .skills-title {
+    font-size: 28px;
+    margin-bottom: 36px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-category-block {
+    padding: 20px;
+  }
+
+  .category-title {
+    font-size: 16px;
+  }
+
+  .skill-chip {
+    padding: 8px 14px;
+  }
+
+  .chip-text {
+    font-size: 13px;
+  }
+}
